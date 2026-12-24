@@ -1,7 +1,3 @@
-/* =====================================
-   GENERAL SETTINGS
-===================================== */
-
 * {
     margin: 0;
     padding: 0;
@@ -30,9 +26,7 @@ section {
 }
 
 
-/* =====================================
-   NAVIGATION BAR
-===================================== */
+/* navigation */
 
 header {
     width: 100%;
@@ -89,9 +83,7 @@ header {
 }
 
 
-/* =====================================
-   HERO SECTION
-===================================== */
+/*  HERO SECTION */
 
 .hero {
     display: flex;
@@ -176,9 +168,7 @@ header {
 }
 
 
-/* =====================================
-   FEATURES SECTION
-===================================== */
+/* FEATURES SECTION*/
 
 .features {
     padding: 70px 3.5%;
@@ -272,9 +262,7 @@ header {
 }
 
 
-/* =====================================
-   PRICING SECTION
-===================================== */
+/* pricing sec */
 
 .pricing {
     background-color: #ffffff;
@@ -405,9 +393,7 @@ header {
 }
 
 
-/* =====================================
-   CUSTOMERS SECTION
-===================================== */
+/* CUSTOMERS SEC*/
 
 .customers {
     padding: 80px 3.5%;
@@ -439,9 +425,7 @@ header {
 }
 
 
-/* =====================================
-   REVIEWS SECTION
-===================================== */
+/*    REVIEWS SEC */
 
 .reviews {
     padding: 80px 3.5%;
@@ -554,9 +538,7 @@ header {
 }
 
 
-/* =====================================
-   FAQ SECTION
-===================================== */
+/*  FAQ SEC*/
 
 .faq {
     padding: 80px 3.5%;
@@ -594,9 +576,7 @@ header {
 }
 
 
-/* =====================================
-   CONTACT SECTION
-===================================== */
+/*   CONTACT SEC */
 
 .contact {
     background-color: #ffffff;
@@ -624,9 +604,7 @@ header {
 }
 
 
-/* =====================================
-   SUPPORT SECTION
-===================================== */
+/*  SUPPORT SEC */
 
 .support-section {
     padding: 30px 1.8%;
@@ -789,9 +767,7 @@ header {
 }
 
 
-/* =====================================
-   HAHUCLOUD FOOTER (MATCHED TO REFERENCE)
-===================================== */
+/* Hahucloud footer (matched to ref) */
 
 .main-footer {
     position: relative;
@@ -950,7 +926,7 @@ header {
     margin-right: 5px;
 }
 
-/* PAYMENT METHOD IMAGES */
+/* payment and images */
 
 .payment-card {
     width: 64px;
@@ -1057,9 +1033,7 @@ header {
 }
 
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+/* responsive design */
 
 @media screen and (max-width: 1000px) {
 
@@ -1245,5 +1219,6 @@ header {
     .support-hours {
         font-size: 12px;
     }
+    
 
 }
